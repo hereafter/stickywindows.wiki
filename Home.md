@@ -29,7 +29,7 @@ You could have picture in picture for app does not support that yet, for example
 
 ![cmd picture in picture](https://github.com/hereafter/stickywindows/blob/master/docs/images/cmd.png)
 
-**Version 1.1** Update introduces some advanced features.
+**Version 1.1** update introduces some advanced features.
 
 ### Run in background
 
