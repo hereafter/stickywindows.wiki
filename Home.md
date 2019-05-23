@@ -31,7 +31,23 @@ You could have picture in picture for app does not support that yet, for example
 
 **Version 1.1** update introduces some advanced features.
 
+
+
 ### Run in background
+
+When this option is enabled by default, the sticky window app now runs in the background after you close the main window.
+It can be used to keep a notification icon in the system notification area, enable keyboard or mouse shortcuts etc.
+
+### Notification Icon
+
+By default this is enabled, users are presented with a pin icon in the taskbar notification area.
+It adapters to the windows 10 themes to blend-in. It supports the light theme in May 2019 update.
+
+
+
+
+
+
 
 
 
