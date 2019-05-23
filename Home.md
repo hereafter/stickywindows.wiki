@@ -35,7 +35,7 @@ You could have picture in picture for app does not support that yet, for example
 
 ### Run in background
 
-When this option is enabled by default, the sticky window app now runs in the background after you close the main window.
+This option is enabled by default, the sticky window app now runs in the background after you close the main window.
 It can be used to keep a notification icon in the system notification area, enable keyboard or mouse shortcuts etc.
 
 ### Notification Icon
@@ -50,7 +50,16 @@ With mouse right click, it presents a context menu with these commands:
 **Exit**: terminate application, include background service, no system resource is ever used by this app.
 
 
+### Keyboard/Mouse shortcuts
 
+When background service is running, you may move your mouse cursor into a target window.
+Hold down "Windows" key, and then press "F10", (WIN+F10), or
+Hold down "Windows" key, right click the mouse.
+
+A quick access menu showing the stickiness of the target window, 
+
+**"Sticky"** to toggle the stickiness (topmost) of the window.
+**"Cancel"** to dismiss the menu.
 
 
 
