@@ -8,9 +8,13 @@
 <img src="https://assets.windowsphone.com/85864462-9c82-451e-9355-a3d5f874397a/English_get-it-from-MS_InvariantCulture_Default.png" width="284" height="104">
 </a>
 
+Support me on [Patreon](https://www.patreon.com/bePatron?u=7834868) 
+
 
 This app makes your application windows sticky. Make any application window always stay on top even if it is
 not active.
+
+
 
 Sticky Notes for Windows 10 is easily obstructed by your browsers, don't you wish you could pin it to stay on top.
 
