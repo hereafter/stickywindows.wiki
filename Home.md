@@ -48,8 +48,11 @@ It adapters to the windows 10 themes to blend-in. It supports the light theme in
 With mouse right click, it presents a context menu with these commands:
 
 **Open**: open the main window
+
 **Settings**: open the settings
+
 **Exit**: terminate application, include background service, no system resource is ever used by this app.
+
 
 Left mouse click on the icon launches the main window.
 
