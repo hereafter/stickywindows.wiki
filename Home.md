@@ -57,6 +57,8 @@ With mouse right click, it presents a context menu with these commands:
 Left mouse click on the icon launches the main window.
 
 
+![](https://github.com/hereafter/stickywindows/blob/master/docs/images/left-click.png)
+
 ### Keyboard/Mouse shortcuts
 
 When background service is running, you may move your mouse cursor into a target window.
