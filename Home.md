@@ -41,10 +41,15 @@ It can be used to keep a notification icon in the system notification area, enab
 By default this is enabled, users are presented with a pin icon in the taskbar notification area.
 It adapters to the windows 10 themes to blend-in. It supports the light theme in May 2019 update.
 
+![](https://github.com/hereafter/stickywindows/blob/master/docs/images/dark-themed.png)
+
+![](https://github.com/hereafter/stickywindows/blob/master/docs/images/light-themed.png)
 
 With mouse right click, it presents a context menu with these commands:
 **Open**: open the main window
+
 **Settings**: open the settings
+
 **Exit**: terminate application, include background service, no system resource is ever used by this app.
 
 
@@ -53,6 +58,8 @@ With mouse right click, it presents a context menu with these commands:
 When background service is running, you may move your mouse cursor into a target window.
 Hold down "Windows" key, and then press "F10", (WIN+F10), or
 Hold down "Windows" key, right click the mouse.
+
+![](https://github.com/hereafter/stickywindows/blob/master/docs/images/shortcut-menu.png)
 
 A quick access menu showing the stickiness of the target window, 
 
@@ -70,6 +77,9 @@ To disable this behavior Please use "Task Manager".
 
 ### Settings
 
+![](https://github.com/hereafter/stickywindows/blob/master/docs/images/settings.png)
+
+You are always in control, set your own preferences.
 
 
 
