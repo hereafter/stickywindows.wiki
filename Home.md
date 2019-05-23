@@ -46,6 +46,7 @@ It adapters to the windows 10 themes to blend-in. It supports the light theme in
 ![](https://github.com/hereafter/stickywindows/blob/master/docs/images/light-themed.png)
 
 With mouse right click, it presents a context menu with these commands:
+
 **Open**: open the main window
 
 **Settings**: open the settings
