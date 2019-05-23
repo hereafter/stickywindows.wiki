@@ -31,8 +31,6 @@ You could have picture in picture for app does not support that yet, for example
 
 **Version 1.1** update introduces some advanced features.
 
-
-
 ### Run in background
 
 This option is enabled by default, the sticky window app now runs in the background after you close the main window.
@@ -59,8 +57,18 @@ Hold down "Windows" key, right click the mouse.
 A quick access menu showing the stickiness of the target window, 
 
 **"Sticky"** to toggle the stickiness (topmost) of the window.
+
 **"Cancel"** to dismiss the menu.
 
+### Auto Startup
+
+By default, the app starts when you login Windows.
+
+To disable this behavior Please use "Task Manager".
+
+[Read more](https://support.microsoft.com/en-us/help/4026268/windows-10-change-startup-apps)
+
+### Settings
 
 
 
