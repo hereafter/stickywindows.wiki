@@ -4,7 +4,7 @@
 + [NEW] Always running in background by default with options to turn off.
 + [NEW] Auto-start option when you login.
 + [NEW] Optional shortcut icon in system notification area.
-+ [NEW] Shortcut menu to adjust stickiness of a window.
++ [NEW] Shortcut menu to adjust stickiness of a window under mouse cursor.
 + [NEW] Keyboard shortcut to access shortcut menu.
 + [NEW] Mouse shortcut to access shortcut menu.
 
