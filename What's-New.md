@@ -1,6 +1,16 @@
+# Version 1.2
+06/14/2019
+
+Edge browser reset stickiness after users move away from its windows.
+In this version, the background service ensures that the flag stays even after users switched away from Edge browser windows.
+
+
++[NEW] Edge browser reset "stickyness", now background service ensures a window stays on top when it is set to be "sticky' this requires "Run in background" enabled in the settings.
+
 # Version 1.1
 05/23/2019
 
++ [FIX] Fix unable to detect sticky notes windows in 1903 update.
 + [NEW] Always running in background by default with options to turn off.
 + [NEW] Auto-start option when you login.
 + [NEW] Optional shortcut icon in system notification area.
