@@ -5,7 +5,7 @@ Edge browser reset stickiness after users move away from its windows.
 In this version, the background service ensures that the flag stays even after users switched away from Edge browser windows.
 
 
-+[NEW] Edge browser reset "stickyness", now background service ensures a window stays on top when it is set to be "sticky' this requires "Run in background" enabled in the settings.
++ [NEW] Edge browser reset "stickyness", now background service ensures a window stays on top when it is set to be "sticky' this requires "Run in background" enabled in the settings.
 
 # Version 1.1
 05/23/2019
