@@ -5,8 +5,6 @@
 <a href='https://www.microsoft.com/store/apps/9N4D4G9D72VG?cid=storebadge&ocid=badge'>
 <img src='https://store-images.s-microsoft.com/image/apps.41535.13989569010165485.05226496-5aec-400a-8bee-fba461c01d2c.76a0dd1a-adac-46d2-980e-11df12ac3677?mode=scale&q=90&h=270&w=270&background=%23BB89F3' width='104' height='104'>
 
-<img src="https://assets.windowsphone.com/85864462-9c82-451e-9355-a3d5f874397a/English_get-it-from-MS_InvariantCulture_Default.png" width="284" height="104">
-</a>
 
 This app makes your application windows sticky. Make any application window always stay on top even if it is
 not active.
