@@ -1,3 +1,20 @@
+# Version 2.0
+05/07/2021
+
+A complete re-write of the same app except it is smaller in memory usage and faster in performance.
+
++ [NEW] a new engine with smaller memory usage
++ [NEW] native arm64 builds
++ [FIX] 'Feedback' typo
++ [UPDATE] "bold" notification icon.
+
+
+
+
+
+
+
+
 # Version 1.2
 06/14/2019
 
