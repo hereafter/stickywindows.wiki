@@ -4,10 +4,15 @@
 More accessible.
 
 +[NEW] Notification icon turns 'green' if current active window is sticky, while the tooltip shows which window.
+
 +[NEW] Keyboard shortcut "SHIFT+WIN+F10" toggles stickiness of a window under the cursor directly.
+
 +[NEW] Mouse shortcut "WIN"+"DOUBLE CLICK" toggles stickiness of a window under the cursor directly.
+
 +[NEW] Window list updates automatically when necessary.
+
 +[UPDATE] UI updates to make it coherent with windows 11.
+
 +[FIX] Windows taskbar and desktop are shown with the "stickiness" popup menu.
 
 
