@@ -1,5 +1,8 @@
 # Sticky Windows
 
+# [What's New?](https://github.com/hereafter/stickywindows/wiki/What's-New)
+
+
 **Make any window always on top.**
 
 <a href='https://www.microsoft.com/store/apps/9N4D4G9D72VG?cid=storebadge&ocid=badge'>
